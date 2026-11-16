@@ -199,6 +199,80 @@ export default function Projects() {
         <Project>
           <ProjectHeader>
             <Title size="normal" noMargin>
+              pocketband
+            </Title>
+            <ProjectLinks
+              links={[
+                { label: "Web", href: "https://pocketband.fun" },
+                {
+                  label: "App Store",
+                  href: "https://apps.apple.com/app/id6826279581",
+                },
+              ]}
+            />
+          </ProjectHeader>
+          <ProjectImageGrid>
+            <ProjectImage>
+              <FadeInImage
+                src="/projects/pocketband/1.webp"
+                alt="pocketband: playing along on the pads"
+                width={400}
+                height={866}
+              />
+            </ProjectImage>
+            <ProjectImage>
+              <FadeInImage
+                src="/projects/pocketband/2.webp"
+                alt="pocketband: rewriting a part in the studio"
+                width={400}
+                height={866}
+              />
+            </ProjectImage>
+            <ProjectImage>
+              <FadeInImage
+                src="/projects/pocketband/3.webp"
+                alt="pocketband: performing the song's sections"
+                width={400}
+                height={866}
+              />
+            </ProjectImage>
+          </ProjectImageGrid>
+          <ProjectContent>
+            <DescriptionText>
+              I've always loved music, but every tool I tried to make some was
+              either too complex, or paid, or both. None of them let you just
+              pick it up and play, or simply have fun with it. So I built the
+              one I wanted.
+              <br />
+              pocketband is a groovebox for your phone, with a band that never
+              misses rehearsal. Pick a song and they play it; you join in on the
+              pads, where there are no wrong notes. Turn it round and you're in
+              the studio, rewriting their parts: drums, bass, keys, sounds,
+              effects, section by section.
+              <br />
+              It's simple on purpose and will never do everything. What it does,
+              I want it to do like a real instrument: every note on the beat, no
+              clicks or dropouts, and nothing you make lost. Under it is one
+              sound engine written in C++, the same on iPhone, iPad, Mac,
+              Android and the web, so a song sounds the same wherever you play
+              it. Your songs sync between devices without an account, and it's
+              free.
+            </DescriptionText>
+            <TechStack>
+              <TechBadge>C++</TechBadge>
+              <TechBadge>Swift</TechBadge>
+              <TechBadge>SwiftUI</TechBadge>
+              <TechBadge>Kotlin</TechBadge>
+              <TechBadge>React</TechBadge>
+              <TechBadge>WebAssembly</TechBadge>
+              <TechBadge>Cloudflare Workers</TechBadge>
+            </TechStack>
+          </ProjectContent>
+        </Project>
+        <Separator />
+        <Project>
+          <ProjectHeader>
+            <Title size="normal" noMargin>
               Sideload
             </Title>
             <ProjectLinks
