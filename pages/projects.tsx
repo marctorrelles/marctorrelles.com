@@ -271,6 +271,10 @@ export default function Projects() {
                   label: "App Store",
                   href: "https://apps.apple.com/app/caliu-a-notes-app/id6761850487",
                 },
+                {
+                  label: "Google Play",
+                  href: "https://play.google.com/store/apps/details?id=com.marctorrelles.caliu",
+                },
               ]}
             />
           </ProjectHeader>
@@ -305,26 +309,26 @@ export default function Projects() {
               I take a lot of notes. Ideas, lists, half-written things I come
               back to months later. For years I bounced between apps: Bear
               looked right but was Apple only, Obsidian did everything and felt
-              like work, and the rest wanted me online all the time. At some
-              point I stopped looking and started building.
+              like work, and the rest wanted me online all the time. What I
+              wanted was an app as polished as Bear that my AI tools could also
+              reach. At some point I stopped looking and started building it.
               <br />
               Caliu is a Markdown notes app that feels like a quiet page. Your
               notes live on your device first, work fully offline, and sync in
               the background when there is a connection. Organisation is
               hashtags, not folders: write #work/project inside a note and it
               belongs there. Pin a reminder to a note and it finds you on
-              whatever device you pick up. Talk to it and it writes clean
-              Markdown. And because I wanted my own tools to reach my notes, it
-              ships with a REST API and an MCP server, so Claude or Cursor can
-              read and write them too.
+              whatever device you pick up. And it ships with a REST API and an
+              MCP server, so Claude or Cursor can read and write your notes too.
               <br />
-              It runs natively on iPhone, iPad, Mac and Apple Watch, and on the
-              web. It's the app I open every morning, which is the only real
-              reason it exists.
+              It runs natively on iPhone, iPad, Mac, Apple Watch and Android,
+              and on the web. It's the app I open every morning, which is the
+              only real reason it exists.
             </DescriptionText>
             <TechStack>
               <TechBadge>Swift</TechBadge>
               <TechBadge>SwiftUI</TechBadge>
+              <TechBadge>Kotlin</TechBadge>
               <TechBadge>React</TechBadge>
               <TechBadge>TypeScript</TechBadge>
               <TechBadge>Cloudflare Workers</TechBadge>
