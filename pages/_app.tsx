@@ -2,7 +2,6 @@ import { AnimatePresence, motion } from "framer-motion"
 import App from "next/app"
 import dynamic from "next/dynamic"
 import Head from "next/head"
-import { Router } from "next/router"
 import styled from "styled-components"
 
 import Background from "../components/Background"
@@ -120,19 +119,16 @@ export default class MyApp extends App {
   }
 
   async componentDidMount() {
+    this.props.router.events.on("routeChangeComplete", this.scrollToTop)
     await loadFonts()
     this.setState({ fontsLoaded: true })
   }
 
-  // Missing some props, ignoring for simplicity
-  componentDidUpdate(prevProps: Readonly<{ router: Router }>) {
-    prevProps.router.events.on("routeChangeComplete", () => {
-      window.scrollTo({
-        top: 0,
-        behavior: "smooth",
-      })
-    })
+  componentWillUnmount() {
+    this.props.router.events.off("routeChangeComplete", this.scrollToTop)
   }
+
+  scrollToTop = () => window.scrollTo({ top: 0, behavior: "smooth" })
 
   render() {
     const { Component, pageProps, router } = this.props
